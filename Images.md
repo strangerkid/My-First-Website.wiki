@@ -1,0 +1,1 @@
+Welcome to the My-First-Website wiki!![Funny Dog](https://www.google.com/search?q=funny+dog&rlz=1C5CHFA_enUS917US917&sxsrf=ALeKk017Bf48JSjT1OKLrBlvUWpb1sywTw:1614702503692&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiVx5nJg5LvAhVZXM0KHQQ2CmsQ_AUoAXoECBAQAw&biw=1440&bih=701#imgrc=3MbwqRm8U-dnNM)
